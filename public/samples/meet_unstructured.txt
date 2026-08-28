@@ -1,0 +1,5 @@
+[10:00:00] Alice: Hi guys, let's catch up on the API design.
+[10:00:10] Bob: Yeah, we have several options for authentication: OAuth2 or basic API Keys.
+[10:00:20] Alice: We should check the security requirements first.
+[10:00:30] Bob: Okay, Bob will research OAuth2 libraries by 2026-09-12.
+[10:00:40] Alice: Sounds good. Let's meet again next week to decide which authentication option we will use.

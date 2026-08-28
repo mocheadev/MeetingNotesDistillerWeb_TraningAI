@@ -1,0 +1,35 @@
+1
+00:00:01,000 --> 00:00:05,000
+John Doe: Hello team, let's discuss our final deployment plans for the Project Alpha dashboard.
+
+2
+00:00:05,500 --> 00:00:09,000
+John Doe: As you know, our official launch and go-live date is scheduled for 2026-09-15.
+
+3
+00:00:09,200 --> 00:00:13,000
+Jane Smith: Yes, we need to make sure everything is in place. First, we need a decision on the hosting platform.
+
+4
+00:00:13,500 --> 00:00:19,000
+John Doe: We decided to deploy the dashboard services on Google Cloud Run because it's fully managed.
+
+5
+00:00:19,200 --> 00:00:22,800
+Jane Smith: Great. Bob, can you build the Docker image and push it to the registry?
+
+6
+00:00:23,000 --> 00:00:26,500
+Bob Jones: Sure, Bob will build the docker container by 2026-09-10.
+
+7
+00:00:27,000 --> 00:00:32,000
+Jane Smith: Excellent. Also, we need Alice to finalize the security testing.
+
+8
+00:00:32,200 --> 00:00:36,500
+Alice Walker: I will perform the penetration testing on the dashboard and send the report by 2026-09-20.
+
+9
+00:00:37,000 --> 00:00:40,000
+John Doe: Wait, that is after go-live, but let's review it then. Thanks!
